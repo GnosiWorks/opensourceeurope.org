@@ -27,8 +27,9 @@ Messages use the Signal protocol with a post-quantum key exchange. On top of tha
 - A wipe PIN, for the worst day
 - Translation and voice-to-text that run fully on your phone, so your words never leave it
 - Reproducible builds, so anyone can rebuild the app from the public code and check it matches what we ship
+- Block AI and screenshots: one switch stops screenshots and keeps Gemini and other assistants from reading Kryfo
 
-Soon you'll also be able to pass Kryfo from one phone to another without internet or an app store. That matters most in places where downloads are blocked.
+Since version 0.6.4, you can also pass Kryfo from one phone to another without internet or an app store: over a Wi-Fi page with a QR code, a USB stick, or a message in a Kryfo chat. Four words on both screens help you spot a mix-up. That matters most in places where downloads are blocked.
 
 ## What's next
 
